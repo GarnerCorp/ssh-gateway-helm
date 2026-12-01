@@ -9,6 +9,7 @@ kubernetes
 linux
 Mailchimp
 nindent
+northamerica
 openssh
 rsa
 Sendgrid
